@@ -45,4 +45,7 @@ config :spark,
     "Ash.Domain": [section_order: [:resources, :policies, :authorization, :domain, :execution]]
   ]
 
+config :ash_task_lab,
+  ash_domains: [AshTaskLab.Tasks]
+
 import_config "#{config_env()}.exs"
